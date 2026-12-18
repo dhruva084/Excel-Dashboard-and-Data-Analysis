@@ -1,4 +1,4 @@
-# ESG Excel Analytics Project
+# Excel Dashboard & Data Analysis
 
 # Project Overview
 
